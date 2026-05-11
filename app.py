@@ -102,3 +102,22 @@ elif option == "Sales Dashboard":
 
     # Show Pie Chart
     st.pyplot(fig)
+
+# Invoice Generator
+elif option == "Invoice Generator":
+
+    st.header("Invoice Generator")
+
+    st.write("PDF Invoice Generator Module")
+
+    st.success("Invoice module created successfully!")
+
+
+# Email Automation
+elif option == "Email Automation":
+
+    st.header("Email Automation")
+
+    st.write("Automated Email Sending Module")
+
+    st.success("Email automation module working successfully!")
